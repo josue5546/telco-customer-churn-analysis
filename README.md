@@ -1,5 +1,7 @@
 # Customer Churn Analysis & Retention Strategy
+[← All Portfolio Projects](https://github.com/josue5546/Josue-Portfolio) | [Portfolio Website — EN / FR](https://josue5546.github.io/)
 
+---
 **Business & Data Analytics Portfolio Project**
 
 **Tools:** Excel Power Query | MySQL | Python | Power BI | ChatGPT (AI-Assisted)
